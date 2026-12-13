@@ -16,7 +16,7 @@ in both coordinates of the p-adic ring Z_p[ω]. The Lean statement is `CalderonQ
 
 ## How this was produced
 
-The Lean proof was written by AI coding agents (Claude Code; the Codex and Grok seats also produced passing proofs, which are not included here) in an automated pipeline run by Alexander Sheppert, and checked by the Lean kernel. The statement was typed in separately, and a second AI auditor re-typed the definitions from the source papers and confirmed they are definitionally equal to the ones here. **No human mathematician has reviewed this, and it has not been refereed.** The tools involved were Claude Code, Codex, Grok Build and Antigravity; Lean did the checking.
+The Lean proof was written by AI coding agents (Claude Code; the Codex and Grok seats also produced passing proofs, which are not included here) in an automated pipeline run by Alexander Sheppert, and checked by the Lean kernel. The statement was typed in separately, and a second AI auditor re-typed the definitions from the source papers and confirmed they are definitionally equal to the ones here. **No human mathematician has reviewed this, and it has not been refereed. Human expert review is still pending.** The tools involved were Claude Code, Codex, Grok Build and Antigravity; Lean did the checking.
 
 ## Credit
 
